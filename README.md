@@ -143,6 +143,4 @@ XLeVR/                    VR websocket/control utilities
 
 ## Notes
 
-This snapshot intentionally excludes local planning notes, generated docs builds, private TLS key material, and Markdown files other than this README.
-
 Footnote: this work is based on the original XLeRobot project: https://github.com/Vector-Wangel/XLeRobot
