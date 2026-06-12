@@ -1,0 +1,9 @@
+websockets>=12
+msgpack>=1.0
+numpy
+opencv-python
+trimesh
+
+# Install LingBot-Map separately from https://github.com/robbyant/lingbot-map
+# in a Python 3.10 CUDA environment, including torch/torchvision/flashinfer as
+# recommended by that repository.

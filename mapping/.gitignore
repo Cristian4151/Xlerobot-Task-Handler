@@ -1,0 +1,5 @@
+sessions/
+outputs/
+*.log
+*_contact_sheet.jpg
+zones.json

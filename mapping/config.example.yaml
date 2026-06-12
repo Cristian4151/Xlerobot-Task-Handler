@@ -1,0 +1,25 @@
+# Example settings for the XLeRobot mapping bridge.
+# The current scripts use CLI flags directly; keep this file as a runbook/config record.
+
+runpod:
+  host: 127.0.0.1
+  port: 8765
+  output_root: /workspace/xlerobot_mapping_sessions
+  lingbot_root: /workspace/lingbot-map
+  model_path: /workspace/models/lingbot-map-long.pt
+  mode: streaming
+  keyframe_interval: 2
+
+pi:
+  camera: head
+  stream_fps: 5
+  jpeg_quality: 85
+  deadman_button: lb
+  max_xy_speed: 0.12
+  max_theta_speed: 35.0
+  max_wheel_raw: 1200
+
+zones:
+  vlm_url: http://127.0.0.1:9000/v1/chat/completions
+  vlm_model: your-vlm-model
+  extrinsic_frame: c2w
